@@ -4,10 +4,10 @@
 
 const config = {
   // Main Application URL
-  websiteUrl: "http://idriss.iba.rf.gd",
+  websiteUrl: "https://app.operantcloud.com",
 
   // Application Name
-  appName: "WebToDesk",
+  appName: "Operant Cloud",
 
   // Application window width and height
   width: 1280,
